@@ -1,0 +1,7 @@
+{
+  "name": "Khanna Cloth Hub",
+  "description": "A dedicated marketplace for local apparel shops in Khanna, Punjab, connecting local artisans and retailers with customers through a modern digital storefront and AI-powered style assistance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
